@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=180&section=header&text=Gabriela%20Villani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Desenvolvedora+Full+Stack;Automação+%7C+Cloud+%7C+Software+Engineering;Transformando+problemas+em+soluções+elegantes" />
+  <img alt="Desenvolvedora Full Stack | Machine Learning | RAG | IA Generativa" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Desenvolvedora+Full+Stack;Machine+Learning+%7C+RAG+%7C+IA+Generativa;Construindo+solu%C3%A7%C3%B5es+inteligentes" />
 </a>
 
 <p>
