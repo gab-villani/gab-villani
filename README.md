@@ -32,6 +32,7 @@ Atuo entre interfaces, APIs, bancos de dados e infraestrutura — sempre buscand
 ## Atualmente
 
 - 🔍 Trabalhando com automações jurídicas
+- 🤖 Desenvolvendo soluções com Machine Learning, RAG e IAs generativas
 - ☁️ Aprofundando conhecimentos em infraestrutura cloud com AWS
 - ⚙️ Construindo APIs, sistemas web e automações
 - 📚 Estudando boas práticas de engenharia de software
@@ -48,11 +49,23 @@ Atuo entre interfaces, APIs, bancos de dados e infraestrutura — sempre buscand
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
+<p>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
 
 ### Backend e dados
 
 <img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,mysql,sqlite" />
+
+### Inteligência Artificial
+
+<p>
+  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
+  <img src="https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge&logo=bookstack&logoColor=white" />
+  <img src="https://img.shields.io/badge/IA%20Generativa-00A67E?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+</p>
 
 ### Cloud, infraestrutura e ferramentas
 
@@ -84,9 +97,9 @@ Gosto de ciclos curtos, feedback rápido e soluções que conseguem crescer sem 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gab-villani&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img height="170" alt="Estatísticas do GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gab-villani&theme=tokyonight" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gab-villani&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" alt="Linguagens mais utilizadas" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gab-villani&theme=tokyonight" />
 
 <br />
 
