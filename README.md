@@ -51,7 +51,7 @@ Atuo entre interfaces, APIs, bancos de dados e infraestrutura — sempre buscand
 
 <p>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://skillicons.dev/icons?i=html,css" />
+  <img src="https://skillicons.dev/icons?i=html,css,vue,nextjs" />
 </p>
 
 ### Backend e dados
